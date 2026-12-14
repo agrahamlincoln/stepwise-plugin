@@ -2,7 +2,7 @@
   "title": "BRUHsailer Complete Guide",
   "version": "20261120",
   "schemaVersion": "2.0.0",
-  "canonicalVersion": "5.22.41",
+  "canonicalVersion": "5.22.51",
   "totalMinutes": 72000.0,
   "source": "bruhsailer",
   "chapters": [
@@ -195,10 +195,6 @@
                         "quantity": 1
                       },
                       {
-                        "stepId": "1.3.30.11",
-                        "quantity": 8
-                      },
-                      {
                         "stepId": "1.4.26.2",
                         "quantity": 10
                       },
@@ -213,10 +209,6 @@
                       {
                         "stepId": "2.2.11.6",
                         "quantity": 1
-                      },
-                      {
-                        "stepId": "2.3.10.6",
-                        "quantity": 27
                       },
                       {
                         "stepId": "3.1.7.9",
@@ -311,12 +303,20 @@
                             "quantity": 1
                           },
                           {
-                            "stepId": "1.3.30.11",
-                            "quantity": 8
+                            "stepId": "1.4.26.2",
+                            "quantity": 10
                           },
                           {
-                            "stepId": "1.4.26.2",
-                            "quantity": 5
+                            "stepId": "2.1.18.15",
+                            "quantity": 1
+                          },
+                          {
+                            "stepId": "2.1.45.2",
+                            "quantity": 1
+                          },
+                          {
+                            "stepId": "2.2.11.6",
+                            "quantity": 1
                           }
                         ]
                       },
@@ -829,8 +829,8 @@
                                 "quantity": 1
                               },
                               {
-                                "stepId": "1.3.30.11",
-                                "quantity": 8
+                                "stepId": "1.4.26.2",
+                                "quantity": 7
                               }
                             ]
                           }
@@ -2081,49 +2081,49 @@
                           },
                           {
                             "type": "hasItem",
-                            "itemName": "Pride scarf",
+                            "itemName": "Colourful scarf",
                             "quantity": 1,
                             "itemId": 28108
                           },
                           {
                             "type": "hasItem",
-                            "itemName": "Bisexual scarf",
+                            "itemName": "Colourful scarf",
                             "quantity": 1,
                             "itemId": 28109
                           },
                           {
                             "type": "hasItem",
-                            "itemName": "Asexual scarf",
+                            "itemName": "Colourful scarf",
                             "quantity": 1,
                             "itemId": 28110
                           },
                           {
                             "type": "hasItem",
-                            "itemName": "Transgender scarf",
+                            "itemName": "Colourful scarf",
                             "quantity": 1,
                             "itemId": 28111
                           },
                           {
                             "type": "hasItem",
-                            "itemName": "Pansexual scarf",
+                            "itemName": "Colourful scarf",
                             "quantity": 1,
                             "itemId": 28112
                           },
                           {
                             "type": "hasItem",
-                            "itemName": "Non-binary scarf",
+                            "itemName": "Colourful scarf",
                             "quantity": 1,
                             "itemId": 28113
                           },
                           {
                             "type": "hasItem",
-                            "itemName": "Genderqueer scarf",
+                            "itemName": "Colourful scarf",
                             "quantity": 1,
                             "itemId": 28114
                           },
                           {
                             "type": "hasItem",
-                            "itemName": "Lesbian scarf",
+                            "itemName": "Colourful scarf",
                             "quantity": 1,
                             "itemId": 28115
                           }
@@ -4774,7 +4774,11 @@
                         "type": "hasItem",
                         "itemName": "Arrow shaft",
                         "quantity": 1500,
-                        "itemId": 52
+                        "location": "inventory",
+                        "itemId": 52,
+                        "servesSteps": [
+                          "1.1.17.3"
+                        ]
                       },
                       {
                         "type": "hasItem",
@@ -4793,10 +4797,7 @@
                         ]
                       }
                     ],
-                    "mode": "all",
-                    "servesSteps": [
-                      "1.4.28.10"
-                    ]
+                    "mode": "all"
                   },
                   "prerequisites": [
                     "1.1.16.5"
@@ -16212,7 +16213,7 @@
                 {
                   "id": "1.3.21.3",
                   "instruction": "Complete A Shell of a Friend in the Haunted Woods",
-                  "guidance": "Talk to the juvenile snail on the small island in the Haunted Woods, reached by the stepping stone to its south-east. Bring food and a weapon: you fight a level 39 leech and then SnelmLover500, level 50.",
+                  "guidance": "Bring food and a weapon: you fight a level 39 leech and then SnelmLover500, level 50.",
                   "completion": {
                     "type": "questComplete",
                     "questName": "A Shell of a Friend"
@@ -18290,7 +18291,7 @@
                 {
                   "id": "1.3.28.1",
                   "instruction": "Kill a monkey near Brimhaven for the monkey paw (Rag and Bone Man I)",
-                  "guidance": "Soak the paw with the vinegar bought at Draynor before giving it to the Odd Old Man; bank it in the meantime.",
+                  "guidance": "Bank the paw. It needs soaking in the vinegar bought at Draynor and polishing on a fire before the Odd Old Man takes it.",
                   "completion": {
                     "type": "composite",
                     "conditions": [
@@ -18529,16 +18530,6 @@
                   "itemClass": "digsite_pendant"
                 },
                 {
-                  "text": "axe",
-                  "itemId": 1351,
-                  "itemClass": "axe"
-                },
-                {
-                  "text": "tinderbox",
-                  "itemId": 590,
-                  "itemClass": "tinderbox"
-                },
-                {
                   "text": "4 oak logs",
                   "itemId": 1521,
                   "quantity": 4
@@ -18756,7 +18747,7 @@
                 {
                   "id": "1.3.30.7",
                   "instruction": "Grab 4 oak logs for the Lumber Yard sawmill, a hammer and an iron bar for the Fossil Island bank chest, and two vodkas and a marrentill potion (unf) for the Apothecary",
-                  "guidance": "Inventory space is tight, so do not carry spare logs. If you have no marrentill potion (unf), add a clean marrentill to a vial of water.",
+                  "guidance": "If you have no marrentill potion (unf), add a clean marrentill to a vial of water.",
                   "completion": {
                     "type": "composite",
                     "conditions": [
@@ -18911,7 +18902,7 @@
                 {
                   "id": "1.3.30.11",
                   "instruction": "Get the bone charm for Bone Voyage from the Odd Old Man and complete Rag and Bone Man I, starting Rag and Bone Man II",
-                  "guidance": "Put the eight collected bones in pots of vinegar at a bank, and bring an axe and a tinderbox to clean them on the way.",
+                  "guidance": "Put the eight collected bones in pots of vinegar at a bank, then use one on the fire beside him and the rest polish on their own.",
                   "completion": {
                     "type": "composite",
                     "conditions": [
@@ -21708,7 +21699,6 @@
                 {
                   "id": "1.4.9.3",
                   "instruction": "Continue The Writing's on the Wall in the Shayzien Encampment until you have spoken to Sergeant Hudson",
-                  "guidance": "Walk to the War Tent, where Sergeant Hudson stops you before you enter. After his cutscene, inspect the body, the shelves and the blood on the wall in the house just north of where it leaves you. Question Kyle on the path just south of it, then ask Sergeant Hudson about the Keystone Lodge.",
                   "completion": {
                     "type": "varbitValue",
                     "varbitId": 16800,
@@ -22461,7 +22451,7 @@
                 {
                   "id": "1.4.9.43",
                   "instruction": "Run north and complete The Writing's on the Wall",
-                  "guidance": "Skip the quest log's hint to revisit the old murder sites. Cross the bridge to the island west of Watson's house, inspect the plant between the two trees and climb down. After the cutscene, speak to Sergeant Hudson to finish.",
+                  "guidance": "Skip the quest log's hint to revisit the earlier murder sites and go straight to the island west of Watson's house.",
                   "completion": {
                     "type": "questComplete",
                     "questName": "The Writing's on the Wall"
@@ -31355,6 +31345,7 @@
                 {
                   "id": "2.1.2.16",
                   "instruction": "Talk to Dishop Dennis at the farm south-east of the Farming Guild and take on his tasks for A New Leaf",
+                  "guidance": "Arrive with six free inventory slots, or Dennis will not hand over the seeds, compost, onions and Prayer to Brassica.",
                   "completion": {
                     "type": "varbitValue",
                     "varbitId": 16857,
@@ -31387,7 +31378,7 @@
                 {
                   "id": "2.1.2.18",
                   "instruction": "Grow a perfect cabbage, potato and rosemary in the Farming Guild and cook the stew in Dishop Dennis's pot",
-                  "guidance": "Plant all three and protect them from disease before you read the Prayer to Brassica. Dennis gives you only one. The prayer adds about 40 minutes of growth to every patch, enough to finish all three crops, so plant your other patches first.",
+                  "guidance": "Dennis will not replace the Prayer to Brassica, and crops can die when you read it, so plant and protect everything first. It adds about 40 minutes of growth to every patch, including your other herb and allotment patches.",
                   "completion": {
                     "type": "composite",
                     "conditions": [
@@ -31415,7 +31406,6 @@
                 {
                   "id": "2.1.2.19",
                   "instruction": "Make the Brassican sentience potion, give it to Dishop Dennis and take the sprout spies he hands you",
-                  "guidance": "Put a cabbage in a vial of water. Use a bucket of plain compost on Dishop Dennis to bless it, then add the blessed compost to the cabbage potion. He will not bless supercompost or ultracompost.",
                   "completion": {
                     "type": "varbitValue",
                     "varbitId": 16857,
@@ -31432,7 +31422,6 @@
                 {
                   "id": "2.1.2.20",
                   "instruction": "Give a bowl of the stew to Konar quo Maten on top of Mount Karuulm",
-                  "guidance": "Ask Dishop Dennis who gets stew, then fill a bowl from his pot.",
                   "completion": {
                     "type": "composite",
                     "conditions": [
@@ -34823,7 +34812,7 @@
                 {
                   "id": "2.1.18.5",
                   "instruction": "Use a sprout spy on the range in the Al Kharid kebab shop for A New Leaf",
-                  "guidance": "Ring of dueling teleport to Emir's Arena. The kebab shop is just north of the Al Kharid bank.",
+                  "guidance": "Ring of dueling teleport to Emir's Arena.",
                   "completion": {
                     "type": "composite",
                     "conditions": [
@@ -36826,7 +36815,7 @@
                 {
                   "id": "2.1.21.8",
                   "instruction": "Kill baby blue dragons and bank at least one set of baby dragon bones for Rag and Bone Man II",
-                  "guidance": "The baby blue dragons share the cavern with the adults but do not breathe fire. Bank the bones — the Odd Old Man wants them much later, and they can be handed in raw, steeped in vinegar or boiled clean.",
+                  "guidance": "The baby blue dragons share the cavern with the adults but do not breathe fire. Bank the baby dragon bone, not just the ordinary babydragon bones: the Odd Old Man wants it much later, soaked in vinegar and polished on a fire or range.",
                   "completion": {
                     "type": "composite",
                     "conditions": [
@@ -37615,8 +37604,8 @@
                 },
                 {
                   "id": "2.1.24.4",
-                  "instruction": "Kill several werewolves in wolf form for Rag and Bone Man II",
-                  "guidance": "Put Wolfbane away first. It stops werewolves transforming, and only the wolf form drops the bone. You can safespot them on a table in the pub.",
+                  "instruction": "Kill a werewolf in wolf form for Rag and Bone Man II",
+                  "guidance": "Put Wolfbane away first. It stops werewolves transforming, and only the wolf form drops the bone. You can safespot it on a table in the pub.",
                   "completion": {
                     "type": "composite",
                     "conditions": [
@@ -38342,7 +38331,7 @@
                 {
                   "id": "2.1.26.1",
                   "instruction": "Kill ghouls by the River Salve for a ghoul bone and the Morytania Easy task",
-                  "guidance": "Salve Graveyard Teleport lands you beside them. The bone is a one-in-four drop, so expect a few kills.",
+                  "guidance": "Salve Graveyard Teleport lands you beside them. The first kill drops the bone.",
                   "completion": {
                     "type": "composite",
                     "conditions": [
@@ -40534,7 +40523,7 @@
                 {
                   "id": "2.1.30.10",
                   "instruction": "Talk to Daero by the Blurberry Bar and pick Attack and Defence for the 35,000 XP rewards",
-                  "guidance": "Strength and Hitpoints get 20,000 either way.",
+                  "guidance": "Strength and Hitpoints then get 20,000 each.",
                   "completion": {
                     "type": "questProgress",
                     "questName": "Monkey Madness I",
@@ -40779,7 +40768,6 @@
                 {
                   "id": "2.1.30.19",
                   "instruction": "Give the stew to Guildmaster Jane, Mary and a Sergeant around the Farming Guild for A New Leaf",
-                  "guidance": "Ask Dishop Dennis who gets stew, then fill a bowl from his pot for each.",
                   "completion": {
                     "type": "composite",
                     "conditions": [
@@ -40827,7 +40815,7 @@
                 {
                   "id": "2.1.30.20",
                   "instruction": "Return to Dishop Dennis and defeat the five farmers he sends you against to complete A New Leaf",
-                  "guidance": "Protect from Melee blocks all their damage, and leaving the field through the hay bales resets the fight. Put the reward lamp on Prayer.",
+                  "guidance": "Put the reward lamp on Prayer.",
                   "completion": {
                     "type": "questComplete",
                     "questName": "A New Leaf"
@@ -41516,7 +41504,7 @@
                 {
                   "id": "2.1.33.6",
                   "instruction": "Kill zogres at Jiggig for the Rag and Bone Man II bone",
-                  "guidance": "Zogres roam Jiggig and its dungeon, south-east of Castle Wars. The bone drops roughly one kill in four, so expect a few.",
+                  "guidance": "Zogres roam Jiggig and its dungeon, south-east of Castle Wars. The first kill drops the zogre bone, which is separate from the ordinary zogre bones.",
                   "completion": {
                     "type": "composite",
                     "conditions": [
@@ -49854,7 +49842,7 @@
                 {
                   "id": "2.2.18.1",
                   "instruction": "Continue Cold War at the Lumbridge sheep farm",
-                  "guidance": "Do not let Larry teleport you to the iceberg afterwards. You would be stuck there with no easy way back.",
+                  "guidance": "Do not let Larry teleport you to the iceberg afterwards: there is no easy way back, since his boat lands near Rellekka, and the next step is in Lumbridge.",
                   "completion": {
                     "type": "questProgress",
                     "questName": "Cold War",
@@ -50696,7 +50684,7 @@
                 {
                   "id": "2.2.22.1",
                   "instruction": "Smith a gold helmet in the Wilderness Resource Area",
-                  "guidance": "Entry costs 7,500 gp, so take only that much of your cash into the Wilderness, and bring 3 gold bars and a hammer for the helmet for the helmet.",
+                  "guidance": "Entry costs 7,500 gp, so take only that much of your cash into the Wilderness, and bring 3 gold bars and a hammer for the helmet.",
                   "completion": {
                     "type": "varpBitValue",
                     "varpId": 1192,
@@ -56901,7 +56889,7 @@
                 {
                   "id": "2.3.10.8",
                   "instruction": "Teleport to Lumbridge and kill a cow and a chicken for their bones",
-                  "guidance": "Soak both in pots of vinegar and polish them on a fire before you return.",
+                  "guidance": "Leave both unpolished.",
                   "completion": {
                     "type": "composite",
                     "conditions": [
@@ -56909,86 +56897,103 @@
                         "type": "composite",
                         "conditions": [
                           {
-                            "type": "hasItem",
-                            "itemName": "Cow bone",
-                            "quantity": 1,
-                            "location": "anywhere",
-                            "itemId": 34986,
+                            "type": "composite",
+                            "conditions": [
+                              {
+                                "type": "hasItem",
+                                "itemName": "Cow bone",
+                                "quantity": 1,
+                                "location": "anywhere",
+                                "itemId": 34986,
+                                "servesSteps": [
+                                  "2.3.10.9"
+                                ]
+                              },
+                              {
+                                "type": "hasItem",
+                                "itemName": "Cow bone in vinegar",
+                                "quantity": 1,
+                                "location": "anywhere",
+                                "itemId": 34866,
+                                "servesSteps": [
+                                  "2.3.10.9"
+                                ],
+                                "catchUp": true
+                              },
+                              {
+                                "type": "hasItem",
+                                "itemName": "Cow bone",
+                                "quantity": 1,
+                                "location": "anywhere",
+                                "itemId": 34926,
+                                "servesSteps": [
+                                  "2.3.10.9"
+                                ],
+                                "catchUp": true
+                              }
+                            ],
+                            "mode": "any",
                             "servesSteps": [
                               "2.3.10.9"
                             ]
                           },
                           {
-                            "type": "hasItem",
-                            "itemName": "Cow bone in vinegar",
-                            "quantity": 1,
-                            "location": "anywhere",
-                            "itemId": 34866,
+                            "type": "composite",
+                            "conditions": [
+                              {
+                                "type": "hasItem",
+                                "itemName": "Chicken wing",
+                                "quantity": 1,
+                                "location": "anywhere",
+                                "itemId": 34982,
+                                "servesSteps": [
+                                  "2.3.10.9"
+                                ]
+                              },
+                              {
+                                "type": "hasItem",
+                                "itemName": "Chicken wing in vinegar",
+                                "quantity": 1,
+                                "location": "anywhere",
+                                "itemId": 34862,
+                                "servesSteps": [
+                                  "2.3.10.9"
+                                ],
+                                "catchUp": true
+                              },
+                              {
+                                "type": "hasItem",
+                                "itemName": "Chicken wing",
+                                "quantity": 1,
+                                "location": "anywhere",
+                                "itemId": 34922,
+                                "servesSteps": [
+                                  "2.3.10.9"
+                                ],
+                                "catchUp": true
+                              }
+                            ],
+                            "mode": "any",
                             "servesSteps": [
                               "2.3.10.9"
-                            ],
-                            "catchUp": true
-                          },
-                          {
-                            "type": "hasItem",
-                            "itemName": "Cow bone",
-                            "quantity": 1,
-                            "location": "anywhere",
-                            "itemId": 34926,
-                            "servesSteps": [
-                              "2.3.10.9"
-                            ],
-                            "catchUp": true
+                            ]
                           }
                         ],
-                        "mode": "any",
-                        "servesSteps": [
-                          "2.3.10.9"
-                        ]
+                        "mode": "all"
                       },
                       {
-                        "type": "composite",
-                        "conditions": [
-                          {
-                            "type": "hasItem",
-                            "itemName": "Chicken wing",
-                            "quantity": 1,
-                            "location": "anywhere",
-                            "itemId": 34982,
-                            "servesSteps": [
-                              "2.3.10.9"
-                            ]
-                          },
-                          {
-                            "type": "hasItem",
-                            "itemName": "Chicken wing in vinegar",
-                            "quantity": 1,
-                            "location": "anywhere",
-                            "itemId": 34862,
-                            "servesSteps": [
-                              "2.3.10.9"
-                            ],
-                            "catchUp": true
-                          },
-                          {
-                            "type": "hasItem",
-                            "itemName": "Chicken wing",
-                            "quantity": 1,
-                            "location": "anywhere",
-                            "itemId": 34922,
-                            "servesSteps": [
-                              "2.3.10.9"
-                            ],
-                            "catchUp": true
-                          }
-                        ],
-                        "mode": "any",
-                        "servesSteps": [
-                          "2.3.10.9"
-                        ]
+                        "type": "varbitValue",
+                        "varbitId": 16877,
+                        "minValue": 6,
+                        "taskDescription": "Two wish-list bones collected",
+                        "icon": "item:526",
+                        "catchUp": true
                       }
                     ],
-                    "mode": "all"
+                    "mode": "any",
+                    "servesSteps": [
+                      "2.3.10.9"
+                    ]
                   },
                   "prerequisites": [
                     "2.3.10.7"
@@ -56997,7 +57002,7 @@
                 {
                   "id": "2.3.10.9",
                   "instruction": "Return to the Odd Old Man in Silvarea and complete Rag and Bone Man III",
-                  "guidance": "Bring melee gear, food, prayer potions and earmuffs or a Slayer helmet. Protect from Melee covers the ancient banshee and the skeletal horror, but the banshee's special attack switches overhead prayers off.",
+                  "guidance": "Bring melee gear, food, prayer potions and earmuffs or a Slayer helmet. Protect from Melee works on the ancient banshee until its special attack switches overhead prayers off.",
                   "completion": {
                     "type": "questComplete",
                     "questName": "Rag and Bone Man III"
